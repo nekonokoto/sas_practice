@@ -1,0 +1,30 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data _null_;
+4          infile datalines;
+5          input Age Sex Income Color$;
+6          number=_N_;
+7          if sex=2 then do;
+8          g1='Female';
+9          g2='her';
+10         end;
+11         if sex=1 then do;
+12         g1='Male';
+13         g2='his';
+14         end;
+15         g3=propcase(g2);
+16         file print;
+17         title;
+18         put @5 'Observation ' number 'is ' g1+(-1) '.'
+19         /@5 g3 'age is ' age 'and ' g2 'income is ' income dollar8. '.';
+20         put _page_;
+21         datalines;
+27         ;
+28         run;
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

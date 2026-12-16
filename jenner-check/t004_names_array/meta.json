@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_names_array",
+  "source_file": "midterm.sas",
+  "source_blob_sha": "5537246d47d73da414e50e415080221db5b4727f",
+  "source_commit": "2b301b505dfc9435889d415f81f5298c0a6f463f",
+  "notes": "the names array upcase step from midterm.sas, unmodified"
+}

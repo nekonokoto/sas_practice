@@ -1,0 +1,26 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data fm;
+4          input Gender $@;
+5          if Gender='M' then delete;
+6          input age 2. height 2.;
+7          datalines;
+10         ;
+11         run;
+
+NOTE: The data set WORK.FM has 1 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12         proc print data=fm;
+13         run;
+
+NOTE: There were 1 observations read from the data set WORK.FM.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,24 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data sites;
+4          input age site:$20. hits comma7.;
+5          datalines;
+8          ;
+9          run;
+
+NOTE: The data set WORK.SITES has 2 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+10         proc print data=sites;
+11         run;
+
+NOTE: There were 2 observations read from the data set WORK.SITES.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
