@@ -1,0 +1,16 @@
+                                                                                12:39 Wednesday, December 16, 2026     1
+    Observation 1 is Male.
+    His age is 19 and his income is  $14,000.
+                                                                                12:39 Wednesday, December 16, 2026     2
+    Observation 2 is Female.
+    Her age is 45 and her income is  $65,000.
+                                                                                12:39 Wednesday, December 16, 2026     3
+    Observation 3 is Female.
+    Her age is 72 and her income is  $35,000.
+                                                                                12:39 Wednesday, December 16, 2026     4
+    Observation 4 is Male.
+    His age is 31 and his income is  $44,000.
+                                                                                12:39 Wednesday, December 16, 2026     5
+    Observation 5 is Female.
+    Her age is 58 and her income is  $83,000.
+                                                                                12:39 Wednesday, December 16, 2026     6

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_car_report",
+  "source_file": "car.sas",
+  "source_blob_sha": "57002188eefdd095b0aa4d2b0d3e23c2b576b5ed",
+  "source_commit": "2b301b505dfc9435889d415f81f5298c0a6f463f",
+  "notes": "car.sas report step; infile x:\\Cars.dat swapped for inline datalines and file print for the x: output path"
+}

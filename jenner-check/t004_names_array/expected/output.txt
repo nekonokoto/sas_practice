@@ -1,0 +1,6 @@
+                                                         names                  12:39 Wednesday, December 16, 2026     1
+
+  Obs    n1          n2          n3          n4       n5       c1          c2          c3          c4       c5       i
+
+   1     smithers    michaels    gonzalez    hurth    frank    SMITHERS    MICHAELS    GONZALEZ    HURTH    FRANK    6
+

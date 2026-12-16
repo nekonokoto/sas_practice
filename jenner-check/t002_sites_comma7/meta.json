@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sites_comma7",
+  "source_file": "class.sas",
+  "source_blob_sha": "747a7995d4cbacea75603051469faf1f010c72a3",
+  "source_commit": "2b301b505dfc9435889d415f81f5298c0a6f463f",
+  "notes": "the sites data step and proc print from class.sas, unmodified"
+}
